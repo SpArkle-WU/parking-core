@@ -1,0 +1,302 @@
+TAP version 13
+# Subtest: removes retired businesses and their historical aliases
+ok 1 - removes retired businesses and their historical aliases
+  ---
+  duration_ms: 3.826
+  ...
+# Subtest: keeps parking orders, billing, inspection and shared workflow pages
+ok 2 - keeps parking orders, billing, inspection and shared workflow pages
+  ---
+  duration_ms: 0.8599
+  ...
+# Subtest: removes historical generator pages and their empty parent
+ok 3 - removes historical generator pages and their empty parent
+  ---
+  duration_ms: 0.3147
+  ...
+# Subtest: preserves sibling tools, parking pages and route metadata without mutation
+ok 4 - preserves sibling tools, parking pages and route metadata without mutation
+  ---
+  duration_ms: 0.9026
+  ...
+# Subtest: keeps external links and similarly named active components
+ok 5 - keeps external links and similarly named active components
+  ---
+  duration_ms: 0.3706
+  ...
+# Subtest: prunes nested empty groups and accepts an empty menu
+ok 6 - prunes nested empty groups and accepts an empty menu
+  ---
+  duration_ms: 0.3363
+  ...
+# Subtest: parses a Spring SSE JSON event
+ok 7 - parses a Spring SSE JSON event
+  ---
+  duration_ms: 5.2511
+  ...
+# Subtest: handles chunks split across event boundaries and CRLF
+ok 8 - handles chunks split across event boundaries and CRLF
+  ---
+  duration_ms: 0.6869
+  ...
+# Subtest: ignores comments and empty blocks
+ok 9 - ignores comments and empty blocks
+  ---
+  duration_ms: 0.4558
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 155.5032
+
+> parking-web@3.9.2 build:prod
+> vue-cli-service build
+
+
+-  Building for production...
+ WARNING  Compiled with 2 warnings10:50:16
+
+ warning  
+
+asset size limit: The following asset(s) exceed the recommended size limit (244 KiB).
+This can impact web performance.
+Assets: 
+  static/img/login-background.316f96dd.jpg (4.43 MiB)
+  static/css/app.5ac225f9.css (307 KiB)
+  static/js/app.b31eed99.js (284 KiB)
+  static/js/chunk-1d7d97ec.553344c8.js (1.02 MiB)
+  static/js/chunk-elementUI.ef7743f1.js (751 KiB)
+  static/js/chunk-libs.e68032a7.js (622 KiB)
+  static/js/chunk-1d7d97ec.553344c8.js.gz (333 KiB)
+
+ warning  
+
+entrypoint size limit: The following entrypoint(s) combined asset size exceeds the recommended limit (244 KiB). This can impact web performance.
+Entrypoints:
+  app (1.96 MiB)
+      static/js/chunk-elementUI.ef7743f1.js
+      static/css/chunk-libs.20020923.css
+      static/js/chunk-libs.e68032a7.js
+      static/css/app.5ac225f9.css
+      static/js/app.b31eed99.js
+
+
+  File                                      Size             Gzipped
+
+  dist\static\js\chunk-1d7d97ec.553344c8    1045.34 KiB      333.45 KiB
+  .js
+  dist\static\js\chunk-elementUI.ef7743f    751.24 KiB       192.75 KiB
+  1.js
+  dist\static\js\chunk-libs.e68032a7.js     622.21 KiB       197.23 KiB
+  dist\static\js\app.b31eed99.js            284.21 KiB       87.91 KiB
+  dist\static\js\chunk-60006966.c5244719    137.54 KiB       31.42 KiB
+  .js
+  dist\static\js\chunk-f7ac003a.530baa24    62.74 KiB        17.17 KiB
+  .js
+  dist\static\js\chunk-182363e3.a56aff70    61.41 KiB        11.82 KiB
+  .js
+  dist\static\js\chunk-2d0b2b28.6267aaf1    53.59 KiB        16.22 KiB
+  .js
+  dist\static\js\chunk-4df90d92.6812813c    49.48 KiB        10.81 KiB
+  .js
+  dist\static\js\chunk-7aad1943.18ebc352    46.59 KiB        13.57 KiB
+  .js
+  dist\static\js\chunk-1b9b797e.0f130077    42.02 KiB        12.25 KiB
+  .js
+  dist\static\js\chunk-fb5cfa50.f28b42d7    38.77 KiB        9.64 KiB
+  .js
+  dist\static\js\chunk-e3b15924.54491650    35.23 KiB        9.84 KiB
+  .js
+  dist\static\js\chunk-98cfb806.39f1ced0    34.29 KiB        8.85 KiB
+  .js
+  dist\static\js\chunk-7abff893.a56056ad    33.90 KiB        11.82 KiB
+  .js
+  dist\static\js\chunk-062d5123.781d8e17    21.08 KiB        7.84 KiB
+  .js
+  dist\static\js\chunk-9a2cbd0c.0799b20e    20.33 KiB        5.44 KiB
+  .js
+  dist\static\js\chunk-f05bf788.33190cd6    19.55 KiB        5.17 KiB
+  .js
+  dist\static\js\chunk-3b69bc00.eb991716    19.48 KiB        4.77 KiB
+  .js
+  dist\static\js\chunk-25ccdf6b.096f069a    18.41 KiB        4.96 KiB
+  .js
+  dist\static\js\chunk-1e833158.a9ca5c33    16.68 KiB        3.71 KiB
+  .js
+  dist\static\js\chunk-40934834.6311d4e6    16.34 KiB        4.51 KiB
+  .js
+  dist\static\js\chunk-7b7e6fae.8cc65f32    16.11 KiB        4.78 KiB
+  .js
+  dist\static\js\chunk-35d5b3e7.bad8a7d7    14.63 KiB        3.97 KiB
+  .js
+  dist\static\js\chunk-0e410955.6e9ce4f7    14.04 KiB        4.59 KiB
+  .js
+  dist\static\js\chunk-9f8a6494.8006f3b1    13.42 KiB        4.66 KiB
+  .js
+  dist\static\js\chunk-6a438376.4e269f52    13.38 KiB        4.71 KiB
+  .js
+  dist\static\js\chunk-469ba5ae.b751180a    13.08 KiB        4.53 KiB
+  .js
+  dist\static\js\chunk-6ae34fa6.d28add44    13.03 KiB        3.35 KiB
+  .js
+  dist\static\js\chunk-67d2aed9.ccdcf1b4    12.94 KiB        4.55 KiB
+  .js
+  dist\static\js\chunk-b3cd5d88.05f3aa08    12.83 KiB        3.51 KiB
+  .js
+  dist\static\js\chunk-d19c1a98.bf1b21e6    12.03 KiB        3.29 KiB
+  .js
+  dist\static\js\chunk-8ee3fc10.e5f3c7b7    11.65 KiB        2.73 KiB
+  .js
+  dist\static\js\chunk-65fac6f3.db5b6143    11.50 KiB        3.12 KiB
+  .js
+  dist\static\js\chunk-e69ed224.afbd39b8    11.12 KiB        3.92 KiB
+  .js
+  dist\static\js\chunk-2d0d38ff.9ec63bd3    10.74 KiB        3.24 KiB
+  .js
+  dist\static\js\chunk-2d22252c.0c0803e0    10.11 KiB        2.80 KiB
+  .js
+  dist\static\js\chunk-2d0bce05.fd20f5b9    9.81 KiB         1.50 KiB
+  .js
+  dist\static\js\chunk-ecddd398.e8c92bf3    9.77 KiB         3.25 KiB
+  .js
+  dist\static\js\chunk-04621586.7ab285ea    9.63 KiB         3.33 KiB
+  .js
+  dist\static\js\chunk-2d0c8e18.845f4073    9.26 KiB         2.65 KiB
+  .js
+  dist\static\js\chunk-2d0a480a.40d637be    8.74 KiB         2.85 KiB
+  .js
+  dist\static\js\chunk-2d0c0333.09892a5a    8.62 KiB         2.76 KiB
+  .js
+  dist\static\js\chunk-0d5b0085.b6a34bc3    8.22 KiB         3.20 KiB
+  .js
+  dist\static\js\chunk-18d31268.860ba1b0    8.13 KiB         1.52 KiB
+  .js
+  dist\static\js\chunk-4f55a4ac.a468fa51    7.80 KiB         2.25 KiB
+  .js
+  dist\static\js\chunk-698a5ba1.7827417c    7.64 KiB         2.67 KiB
+  .js
+  dist\static\js\chunk-d73128b0.7523f18b    7.54 KiB         1.76 KiB
+  .js
+  dist\static\js\chunk-1bb80cbd.4083fbd7    7.04 KiB         2.83 KiB
+  .js
+  dist\static\js\chunk-31eae13f.641c11c5    6.85 KiB         2.80 KiB
+  .js
+  dist\static\js\chunk-2b02de32.bc4df343    6.33 KiB         1.68 KiB
+  .js
+  dist\static\js\chunk-e1a6d904.2e67c719    6.30 KiB         1.70 KiB
+  .js
+  dist\static\js\chunk-bfa23786.80145e14    6.19 KiB         2.14 KiB
+  .js
+  dist\static\js\chunk-9a504c04.2e8a2fca    5.93 KiB         2.54 KiB
+  .js
+  dist\static\js\chunk-22ad9195.ece2bb94    5.78 KiB         2.23 KiB
+  .js
+  dist\static\js\chunk-8579d4da.7bd8ed60    5.75 KiB         1.88 KiB
+  .js
+  dist\static\js\chunk-2d226707.75caba2f    5.64 KiB         1.47 KiB
+  .js
+  dist\static\js\chunk-448338c9.13d8dc90    5.60 KiB         2.54 KiB
+  .js
+  dist\static\js\chunk-5b719c7d.d5e0da74    5.55 KiB         1.79 KiB
+  .js
+  dist\static\js\chunk-2727631f.239386a0    5.45 KiB         1.87 KiB
+  .js
+  dist\static\js\chunk-6746b265.b4a2f1df    4.77 KiB         2.14 KiB
+  .js
+  dist\static\js\chunk-50629790.0f84e8b8    4.33 KiB         2.03 KiB
+  .js
+  dist\static\js\chunk-2d0da2ea.7114ad44    4.18 KiB         1.58 KiB
+  .js
+  dist\static\js\chunk-3a08d90c.74e52bb3    4.15 KiB         1.37 KiB
+  .js
+  dist\static\js\chunk-7b46ee4a.a4b39a34    3.58 KiB         1.50 KiB
+  .js
+  dist\static\js\chunk-4191fb90.d3fea964    3.21 KiB         1.18 KiB
+  .js
+  dist\static\js\chunk-2d20955d.31fc2d83    2.11 KiB         1.07 KiB
+  .js
+  dist\static\js\chunk-46f2cf5c.97ef8292    1.54 KiB         0.79 KiB
+  .js
+  dist\static\js\chunk-e648d5fe.63bf4ea1    1.30 KiB         0.81 KiB
+  .js
+  dist\static\js\chunk-210ce324.adbf5251    1.15 KiB         0.59 KiB
+  .js
+  dist\static\js\chunk-210ca3e9.932fdd55    1.14 KiB         0.58 KiB
+  .js
+  dist\static\js\chunk-2d0f012d.ddeb06bb    0.37 KiB         0.27 KiB
+  .js
+  dist\static\css\app.5ac225f9.css          306.50 KiB       47.34 KiB
+  dist\styles\theme-chalk\index.css         234.22 KiB       35.76 KiB
+  dist\static\css\chunk-libs.20020923.cs    39.78 KiB        5.21 KiB
+  s
+  dist\static\css\chunk-1b9b797e.f10d5c1    32.45 KiB        5.61 KiB
+  b.css
+  dist\static\css\chunk-f7ac003a.84f9840    26.10 KiB        4.86 KiB
+  9.css
+  dist\static\css\chunk-9a504c04.4bdcd55    9.20 KiB         1.80 KiB
+  3.css
+  dist\static\css\chunk-1bb80cbd.a9ce837    7.61 KiB         1.59 KiB
+  1.css
+  dist\static\css\chunk-98cfb806.10e777d    7.03 KiB         1.62 KiB
+  f.css
+  dist\static\css\chunk-e3b15924.c5292c0    6.41 KiB         1.64 KiB
+  0.css
+  dist\static\css\chunk-448338c9.34f8636    5.54 KiB         1.27 KiB
+  3.css
+  dist\static\css\chunk-46f2cf5c.17fbdb6    4.64 KiB         0.83 KiB
+  b.css
+  dist\static\css\chunk-fb5cfa50.7ec2b66    4.29 KiB         1.03 KiB
+  4.css
+  dist\static\css\chunk-b3cd5d88.7449620    2.24 KiB         0.63 KiB
+  2.css
+  dist\static\css\chunk-4df90d92.6dfe926    2.24 KiB         0.78 KiB
+  d.css
+  dist\static\css\chunk-4f55a4ac.5a402cd    1.96 KiB         0.55 KiB
+  2.css
+  dist\static\css\chunk-9a2cbd0c.6d955fa    1.95 KiB         0.70 KiB
+  a.css
+  dist\static\css\chunk-50629790.0a301c6    1.80 KiB         0.58 KiB
+  e.css
+  dist\static\css\chunk-35d5b3e7.6a3ff74    1.52 KiB         0.51 KiB
+  0.css
+  dist\static\css\chunk-4191fb90.6a3ff74    1.52 KiB         0.51 KiB
+  0.css
+  dist\static\css\chunk-22ad9195.02ee86d    1.43 KiB         0.47 KiB
+  a.css
+  dist\static\css\chunk-f05bf788.867e464    1.33 KiB         0.46 KiB
+  4.css
+  dist\static\css\chunk-25ccdf6b.ecea2c5    1.28 KiB         0.39 KiB
+  f.css
+  dist\static\css\chunk-bfa23786.1d39023    1.11 KiB         0.46 KiB
+  8.css
+  dist\static\css\chunk-182363e3.1761544    1.01 KiB         0.42 KiB
+  2.css
+  dist\static\css\chunk-6746b265.3e10cd5    0.99 KiB         0.41 KiB
+  9.css
+  dist\static\css\chunk-e648d5fe.bbc9fa9    0.73 KiB         0.29 KiB
+  5.css
+  dist\static\css\chunk-65fac6f3.e0646fe    0.44 KiB         0.25 KiB
+  2.css
+  dist\static\css\chunk-698a5ba1.f2078e2    0.37 KiB         0.26 KiB
+  8.css
+  dist\static\css\chunk-7b7e6fae.f2078e2    0.37 KiB         0.26 KiB
+  8.css
+  dist\static\css\chunk-6ae34fa6.660e959    0.15 KiB         0.13 KiB
+  2.css
+  dist\static\css\chunk-7b46ee4a.660e959    0.15 KiB         0.13 KiB
+  2.css
+  dist\static\css\chunk-18d31268.352d08b    0.04 KiB         0.06 KiB
+  a.css
+  dist\static\css\chunk-1e833158.352d08b    0.04 KiB         0.06 KiB
+  a.css
+
+  Images and other types of assets omitted.
+
+ DONE  Build complete. The dist directory is ready to be deployed.
+ INFO  Check out deployment instructions at https://cli.vuejs.org/guide/deployment.html
+      

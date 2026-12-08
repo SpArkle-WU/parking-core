@@ -1,0 +1,158 @@
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::               (v3.5.13)
+
+2026-09-20T20:26:20.729+08:00  INFO 65024 --- [parking-agent] [           main] c.parkops.agent.ParkingAgentApplication  : Starting ParkingAgentApplication v0.1.0-SNAPSHOT using Java 17.0.1 with PID 65024 (D:\JavaProjects\parking-core\packing-agent\target\packing-agent-0.1.0-SNAPSHOT.jar started by 吴志鸿 in D:\JavaProjects\parking-core)
+2026-09-20T20:26:20.734+08:00  INFO 65024 --- [parking-agent] [           main] c.parkops.agent.ParkingAgentApplication  : No active profile set, falling back to 1 default profile: "default"
+2026-09-20T20:26:30.512+08:00  INFO 65024 --- [parking-agent] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8090 (http)
+2026-09-20T20:26:30.534+08:00  INFO 65024 --- [parking-agent] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-09-20T20:26:30.535+08:00  INFO 65024 --- [parking-agent] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.53]
+2026-09-20T20:26:30.596+08:00  INFO 65024 --- [parking-agent] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-09-20T20:26:30.598+08:00  INFO 65024 --- [parking-agent] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 9807 ms
+2026-09-20T20:26:31.337+08:00  WARN 65024 --- [parking-agent] [           main] ConfigServletWebServerApplicationContext : Exception encountered during context initialization - cancelling refresh attempt: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'deviceDiagnosisAgent' defined in URL [jar:nested:/D:/JavaProjects/parking-core/packing-agent/target/packing-agent-0.1.0-SNAPSHOT.jar/!BOOT-INF/classes/!/cn/parkops/agent/agent/DeviceDiagnosisAgent.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'agentChatClient' defined in class path resource [cn/parkops/agent/config/SpringAiConfig.class]: Unsatisfied dependency expressed through method 'agentChatClient' parameter 0: Error creating bean with name 'dashScopeChatModel' defined in class path resource [com/alibaba/cloud/ai/autoconfigure/dashscope/DashScopeChatAutoConfiguration.class]: Failed to instantiate [com.alibaba.cloud.ai.dashscope.chat.DashScopeChatModel]: Factory method 'dashScopeChatModel' threw exception with message: Error creating bean with name 'restClientBuilder' defined in class path resource [org/springframework/boot/autoconfigure/web/client/RestClientAutoConfiguration.class]: Failed to instantiate [org.springframework.web.client.RestClient$Builder]: Factory method 'restClientBuilder' threw exception with message: java.io.IOException: Unable to establish loopback connection
+2026-09-20T20:26:31.343+08:00  INFO 65024 --- [parking-agent] [           main] o.apache.catalina.core.StandardService   : Stopping service [Tomcat]
+2026-09-20T20:26:31.379+08:00  INFO 65024 --- [parking-agent] [           main] .s.b.a.l.ConditionEvaluationReportLogger : 
+
+Error starting ApplicationContext. To display the condition evaluation report re-run your application with 'debug' enabled.
+2026-09-20T20:26:31.424+08:00 ERROR 65024 --- [parking-agent] [           main] o.s.boot.SpringApplication               : Application run failed
+
+org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'deviceDiagnosisAgent' defined in URL [jar:nested:/D:/JavaProjects/parking-core/packing-agent/target/packing-agent-0.1.0-SNAPSHOT.jar/!BOOT-INF/classes/!/cn/parkops/agent/agent/DeviceDiagnosisAgent.class]: Unsatisfied dependency expressed through constructor parameter 0: Error creating bean with name 'agentChatClient' defined in class path resource [cn/parkops/agent/config/SpringAiConfig.class]: Unsatisfied dependency expressed through method 'agentChatClient' parameter 0: Error creating bean with name 'dashScopeChatModel' defined in class path resource [com/alibaba/cloud/ai/autoconfigure/dashscope/DashScopeChatAutoConfiguration.class]: Failed to instantiate [com.alibaba.cloud.ai.dashscope.chat.DashScopeChatModel]: Factory method 'dashScopeChatModel' threw exception with message: Error creating bean with name 'restClientBuilder' defined in class path resource [org/springframework/boot/autoconfigure/web/client/RestClientAutoConfiguration.class]: Failed to instantiate [org.springframework.web.client.RestClient$Builder]: Factory method 'restClientBuilder' threw exception with message: java.io.IOException: Unable to establish loopback connection
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:804) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.ConstructorResolver.autowireConstructor(ConstructorResolver.java:240) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.autowireConstructor(AbstractAutowireCapableBeanFactory.java:1395) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1232) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:569) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.instantiateSingleton(DefaultListableBeanFactory.java:1228) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingleton(DefaultListableBeanFactory.java:1194) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.preInstantiateSingletons(DefaultListableBeanFactory.java:1130) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.context.support.AbstractApplicationContext.finishBeanFactoryInitialization(AbstractApplicationContext.java:991) ~[spring-context-6.2.17.jar!/:6.2.17]
+	at org.springframework.context.support.AbstractApplicationContext.refresh(AbstractApplicationContext.java:628) ~[spring-context-6.2.17.jar!/:6.2.17]
+	at org.springframework.boot.web.servlet.context.ServletWebServerApplicationContext.refresh(ServletWebServerApplicationContext.java:146) ~[spring-boot-3.5.13.jar!/:3.5.13]
+	at org.springframework.boot.SpringApplication.refresh(SpringApplication.java:752) ~[spring-boot-3.5.13.jar!/:3.5.13]
+	at org.springframework.boot.SpringApplication.refreshContext(SpringApplication.java:439) ~[spring-boot-3.5.13.jar!/:3.5.13]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:318) ~[spring-boot-3.5.13.jar!/:3.5.13]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1361) ~[spring-boot-3.5.13.jar!/:3.5.13]
+	at org.springframework.boot.SpringApplication.run(SpringApplication.java:1350) ~[spring-boot-3.5.13.jar!/:3.5.13]
+	at cn.parkops.agent.ParkingAgentApplication.main(ParkingAgentApplication.java:12) ~[!/:0.1.0-SNAPSHOT]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:106) ~[packing-agent-0.1.0-SNAPSHOT.jar:0.1.0-SNAPSHOT]
+	at org.springframework.boot.loader.launch.Launcher.launch(Launcher.java:64) ~[packing-agent-0.1.0-SNAPSHOT.jar:0.1.0-SNAPSHOT]
+	at org.springframework.boot.loader.launch.JarLauncher.main(JarLauncher.java:40) ~[packing-agent-0.1.0-SNAPSHOT.jar:0.1.0-SNAPSHOT]
+Caused by: org.springframework.beans.factory.UnsatisfiedDependencyException: Error creating bean with name 'agentChatClient' defined in class path resource [cn/parkops/agent/config/SpringAiConfig.class]: Unsatisfied dependency expressed through method 'agentChatClient' parameter 0: Error creating bean with name 'dashScopeChatModel' defined in class path resource [com/alibaba/cloud/ai/autoconfigure/dashscope/DashScopeChatAutoConfiguration.class]: Failed to instantiate [com.alibaba.cloud.ai.dashscope.chat.DashScopeChatModel]: Factory method 'dashScopeChatModel' threw exception with message: Error creating bean with name 'restClientBuilder' defined in class path resource [org/springframework/boot/autoconfigure/web/client/RestClientAutoConfiguration.class]: Failed to instantiate [org.springframework.web.client.RestClient$Builder]: Factory method 'restClientBuilder' threw exception with message: java.io.IOException: Unable to establish loopback connection
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:804) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:546) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1375) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1205) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:569) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1708) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1653) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:913) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:791) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	... 28 common frames omitted
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'dashScopeChatModel' defined in class path resource [com/alibaba/cloud/ai/autoconfigure/dashscope/DashScopeChatAutoConfiguration.class]: Failed to instantiate [com.alibaba.cloud.ai.dashscope.chat.DashScopeChatModel]: Factory method 'dashScopeChatModel' threw exception with message: Error creating bean with name 'restClientBuilder' defined in class path resource [org/springframework/boot/autoconfigure/web/client/RestClientAutoConfiguration.class]: Failed to instantiate [org.springframework.web.client.RestClient$Builder]: Factory method 'restClientBuilder' threw exception with message: java.io.IOException: Unable to establish loopback connection
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:657) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:645) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1375) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1205) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:569) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.lambda$doGetBean$0(AbstractBeanFactory.java:339) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.DefaultSingletonBeanRegistry.getSingleton(DefaultSingletonBeanRegistry.java:373) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:337) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:254) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1770) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.resolveDependency(DefaultListableBeanFactory.java:1653) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.ConstructorResolver.resolveAutowiredArgument(ConstructorResolver.java:913) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.ConstructorResolver.createArgumentArray(ConstructorResolver.java:791) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	... 41 common frames omitted
+Caused by: org.springframework.beans.BeanInstantiationException: Failed to instantiate [com.alibaba.cloud.ai.dashscope.chat.DashScopeChatModel]: Factory method 'dashScopeChatModel' threw exception with message: Error creating bean with name 'restClientBuilder' defined in class path resource [org/springframework/boot/autoconfigure/web/client/RestClientAutoConfiguration.class]: Failed to instantiate [org.springframework.web.client.RestClient$Builder]: Factory method 'restClientBuilder' threw exception with message: java.io.IOException: Unable to establish loopback connection
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.lambda$instantiate$0(SimpleInstantiationStrategy.java:200) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiateWithFactoryMethod(SimpleInstantiationStrategy.java:89) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:169) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:653) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	... 55 common frames omitted
+Caused by: org.springframework.beans.factory.BeanCreationException: Error creating bean with name 'restClientBuilder' defined in class path resource [org/springframework/boot/autoconfigure/web/client/RestClientAutoConfiguration.class]: Failed to instantiate [org.springframework.web.client.RestClient$Builder]: Factory method 'restClientBuilder' threw exception with message: java.io.IOException: Unable to establish loopback connection
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:657) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiateUsingFactoryMethod(ConstructorResolver.java:645) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.instantiateUsingFactoryMethod(AbstractAutowireCapableBeanFactory.java:1375) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBeanInstance(AbstractAutowireCapableBeanFactory.java:1205) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.doCreateBean(AbstractAutowireCapableBeanFactory.java:569) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.AbstractAutowireCapableBeanFactory.createBean(AbstractAutowireCapableBeanFactory.java:529) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.doGetBean(AbstractBeanFactory.java:357) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.AbstractBeanFactory.getBean(AbstractBeanFactory.java:202) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.config.DependencyDescriptor.resolveCandidate(DependencyDescriptor.java:254) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory.doResolveDependency(DefaultListableBeanFactory.java:1770) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.DefaultListableBeanFactory$DependencyObjectProvider.getIfAvailable(DefaultListableBeanFactory.java:2560) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.ObjectProvider.getIfAvailable(ObjectProvider.java:144) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at com.alibaba.cloud.ai.autoconfigure.dashscope.DashScopeChatAutoConfiguration.dashScopeChatModel(DashScopeChatAutoConfiguration.java:97) ~[spring-ai-alibaba-autoconfigure-dashscope-1.1.2.1.jar!/:1.1.2.1]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.lambda$instantiate$0(SimpleInstantiationStrategy.java:172) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	... 58 common frames omitted
+Caused by: org.springframework.beans.BeanInstantiationException: Failed to instantiate [org.springframework.web.client.RestClient$Builder]: Factory method 'restClientBuilder' threw exception with message: java.io.IOException: Unable to establish loopback connection
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.lambda$instantiate$0(SimpleInstantiationStrategy.java:200) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiateWithFactoryMethod(SimpleInstantiationStrategy.java:89) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.instantiate(SimpleInstantiationStrategy.java:169) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	at org.springframework.beans.factory.support.ConstructorResolver.instantiate(ConstructorResolver.java:653) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	... 75 common frames omitted
+Caused by: java.io.UncheckedIOException: java.io.IOException: Unable to establish loopback connection
+	at java.net.http/jdk.internal.net.http.HttpClientImpl.<init>(HttpClientImpl.java:328) ~[java.net.http:na]
+	at java.net.http/jdk.internal.net.http.HttpClientImpl.create(HttpClientImpl.java:270) ~[java.net.http:na]
+	at java.net.http/jdk.internal.net.http.HttpClientBuilderImpl.build(HttpClientBuilderImpl.java:135) ~[java.net.http:na]
+	at org.springframework.boot.http.client.JdkHttpClientBuilder.build(JdkHttpClientBuilder.java:76) ~[spring-boot-3.5.13.jar!/:3.5.13]
+	at org.springframework.boot.http.client.JdkClientHttpRequestFactoryBuilder.createClientHttpRequestFactory(JdkClientHttpRequestFactoryBuilder.java:78) ~[spring-boot-3.5.13.jar!/:3.5.13]
+	at org.springframework.boot.http.client.JdkClientHttpRequestFactoryBuilder.createClientHttpRequestFactory(JdkClientHttpRequestFactoryBuilder.java:37) ~[spring-boot-3.5.13.jar!/:3.5.13]
+	at org.springframework.boot.http.client.AbstractClientHttpRequestFactoryBuilder.build(AbstractClientHttpRequestFactoryBuilder.java:68) ~[spring-boot-3.5.13.jar!/:3.5.13]
+	at org.springframework.boot.autoconfigure.web.client.RestClientBuilderConfigurer.configure(RestClientBuilderConfigurer.java:65) ~[spring-boot-autoconfigure-3.5.13.jar!/:3.5.13]
+	at org.springframework.boot.autoconfigure.web.client.RestClientAutoConfiguration.restClientBuilder(RestClientAutoConfiguration.java:96) ~[spring-boot-autoconfigure-3.5.13.jar!/:3.5.13]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method) ~[na:na]
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77) ~[na:na]
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43) ~[na:na]
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568) ~[na:na]
+	at org.springframework.beans.factory.support.SimpleInstantiationStrategy.lambda$instantiate$0(SimpleInstantiationStrategy.java:172) ~[spring-beans-6.2.17.jar!/:6.2.17]
+	... 78 common frames omitted
+Caused by: java.io.IOException: Unable to establish loopback connection
+	at java.base/sun.nio.ch.PipeImpl$Initializer.run(PipeImpl.java:101) ~[na:na]
+	at java.base/sun.nio.ch.PipeImpl$Initializer.run(PipeImpl.java:67) ~[na:na]
+	at java.base/java.security.AccessController.doPrivileged(AccessController.java:569) ~[na:na]
+	at java.base/sun.nio.ch.PipeImpl.<init>(PipeImpl.java:195) ~[na:na]
+	at java.base/sun.nio.ch.WEPollSelectorImpl.<init>(WEPollSelectorImpl.java:78) ~[na:na]
+	at java.base/sun.nio.ch.WEPollSelectorProvider.openSelector(WEPollSelectorProvider.java:33) ~[na:na]
+	at java.base/java.nio.channels.Selector.open(Selector.java:295) ~[na:na]
+	at java.net.http/jdk.internal.net.http.HttpClientImpl$SelectorManager.<init>(HttpClientImpl.java:721) ~[java.net.http:na]
+	at java.net.http/jdk.internal.net.http.HttpClientImpl.<init>(HttpClientImpl.java:325) ~[java.net.http:na]
+	... 91 common frames omitted
+Caused by: java.net.SocketException: Unrecognized Windows Sockets error: 10106: socket
+	at java.base/sun.nio.ch.Net.socket0(Native Method) ~[na:na]
+	at java.base/sun.nio.ch.Net.serverSocket(Net.java:534) ~[na:na]
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.<init>(ServerSocketChannelImpl.java:128) ~[na:na]
+	at java.base/sun.nio.ch.ServerSocketChannelImpl.<init>(ServerSocketChannelImpl.java:109) ~[na:na]
+	at java.base/sun.nio.ch.SelectorProviderImpl.openServerSocketChannel(SelectorProviderImpl.java:72) ~[na:na]
+	at java.base/java.nio.channels.ServerSocketChannel.open(ServerSocketChannel.java:145) ~[na:na]
+	at java.base/sun.nio.ch.PipeImpl.createListener(PipeImpl.java:231) ~[na:na]
+	at java.base/sun.nio.ch.PipeImpl$Initializer$LoopbackConnector.run(PipeImpl.java:125) ~[na:na]
+	at java.base/sun.nio.ch.PipeImpl$Initializer.run(PipeImpl.java:83) ~[na:na]
+	... 99 common frames omitted
+

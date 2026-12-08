@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CompilerConfiguration">
+    <annotationProcessing>
+      <profile default="true" name="Default" enabled="true" />
+      <profile name="Maven default annotation processors profile" enabled="true">
+        <sourceOutputDir name="target/generated-sources/annotations" />
+        <sourceTestOutputDir name="target/generated-test-sources/test-annotations" />
+        <outputRelativeToContentRoot value="true" />
+        <module name="parking-system" />
+        <module name="parking-business" />
+        <module name="parking-framework" />
+        <module name="parking-common" />
+        <module name="parking-quartz" />
+        <module name="packing-agent" />
+        <module name="parking-admin" />
+        <module name="parking-mcp-server" />
+      </profile>
+    </annotationProcessing>
+    <bytecodeTargetLevel>
+      <module name="parking-agent" target="17" />
+    </bytecodeTargetLevel>
+  </component>
+  <component name="JavacSettings">
+    <option name="ADDITIONAL_OPTIONS_OVERRIDE">
+      <module name="packing-agent" options="-parameters" />
+      <module name="parking-mcp-server" options="-parameters" />
+    </option>
+  </component>
+</project>

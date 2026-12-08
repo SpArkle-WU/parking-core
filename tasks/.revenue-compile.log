@@ -1,0 +1,93 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] ParkOps Parking Core                                               [pom]
+[INFO] parking-common                                                     [jar]
+[INFO] parking-system                                                     [jar]
+[INFO] parking-business                                                   [jar]
+[INFO] 
+[INFO] ----------------------< cn.wolfcode:parking-core >----------------------
+[INFO] Building ParkOps Parking Core 3.9.2                                [1/4]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] ---------------------< cn.wolfcode:parking-common >---------------------
+[INFO] Building parking-common 3.9.2                                      [2/4]
+[INFO]   from parking-common\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ parking-common ---
+[INFO] skip non existing resourceDirectory D:\JavaProjects\parking-core\parking-core\parking-common\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ parking-common ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ parking-common ---
+[INFO] skip non existing resourceDirectory D:\JavaProjects\parking-core\parking-core\parking-common\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ parking-common ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ parking-common ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.5.0:jar (default-jar) @ parking-common ---
+[INFO] 
+[INFO] ---------------------< cn.wolfcode:parking-system >---------------------
+[INFO] Building parking-system 3.9.2                                      [3/4]
+[INFO]   from parking-system\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ parking-system ---
+[INFO] Copying 16 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ parking-system ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ parking-system ---
+[INFO] skip non existing resourceDirectory D:\JavaProjects\parking-core\parking-core\parking-system\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ parking-system ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ parking-system ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.5.0:jar (default-jar) @ parking-system ---
+[INFO] 
+[INFO] --------------------< cn.wolfcode:parking-business >--------------------
+[INFO] Building parking-business 3.9.2                                    [4/4]
+[INFO]   from parking-business\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] The artifact mysql:mysql-connector-java:jar:8.0.33 has been relocated to com.mysql:mysql-connector-j:jar:8.0.33: MySQL Connector/J artifacts moved to reverse-DNS compliant Maven 2+ coordinates.
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ parking-business ---
+[INFO] Copying 7 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ parking-business ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ parking-business ---
+[INFO] skip non existing resourceDirectory D:\JavaProjects\parking-core\parking-core\parking-business\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ parking-business ---
+[INFO] Nothing to compile - all classes are up to date.
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ parking-business ---
+[INFO] Tests are skipped.
+[INFO] 
+[INFO] --- jar:3.5.0:jar (default-jar) @ parking-business ---
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for ParkOps Parking Core 3.9.2:
+[INFO] 
+[INFO] ParkOps Parking Core ............................... SUCCESS [  0.016 s]
+[INFO] parking-common ..................................... SUCCESS [  3.807 s]
+[INFO] parking-system ..................................... SUCCESS [  0.426 s]
+[INFO] parking-business ................................... SUCCESS [  2.450 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  7.684 s
+[INFO] Finished at: 2026-09-24T11:57:49+08:00
+[INFO] ------------------------------------------------------------------------

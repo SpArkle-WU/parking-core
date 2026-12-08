@@ -1,0 +1,55 @@
+TAP version 13
+# Subtest: removes retired businesses and their historical aliases
+ok 1 - removes retired businesses and their historical aliases
+  ---
+  duration_ms: 2.2927
+  ...
+# Subtest: keeps parking orders, billing, inspection and shared workflow pages
+ok 2 - keeps parking orders, billing, inspection and shared workflow pages
+  ---
+  duration_ms: 0.4627
+  ...
+# Subtest: removes historical generator pages and their empty parent
+ok 3 - removes historical generator pages and their empty parent
+  ---
+  duration_ms: 0.1895
+  ...
+# Subtest: preserves sibling tools, parking pages and route metadata without mutation
+ok 4 - preserves sibling tools, parking pages and route metadata without mutation
+  ---
+  duration_ms: 0.1617
+  ...
+# Subtest: keeps external links and similarly named active components
+ok 5 - keeps external links and similarly named active components
+  ---
+  duration_ms: 0.1244
+  ...
+# Subtest: prunes nested empty groups and accepts an empty menu
+ok 6 - prunes nested empty groups and accepts an empty menu
+  ---
+  duration_ms: 0.0986
+  ...
+# Subtest: parses a Spring SSE JSON event
+ok 7 - parses a Spring SSE JSON event
+  ---
+  duration_ms: 1.2725
+  ...
+# Subtest: handles chunks split across event boundaries and CRLF
+ok 8 - handles chunks split across event boundaries and CRLF
+  ---
+  duration_ms: 0.4255
+  ...
+# Subtest: ignores comments and empty blocks
+ok 9 - ignores comments and empty blocks
+  ---
+  duration_ms: 0.1291
+  ...
+1..9
+# tests 9
+# suites 0
+# pass 9
+# fail 0
+# cancelled 0
+# skipped 0
+# todo 0
+# duration_ms 100.0873

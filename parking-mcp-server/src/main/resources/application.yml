@@ -1,0 +1,36 @@
+server:
+  port: 8091
+
+spring:
+  application:
+    name: parking-mcp-server
+  ai:
+    mcp:
+      server:
+        name: parkops-readonly
+        version: 0.1.0
+        protocol: SSE
+        capabilities:
+          tool: true
+          resource: false
+          prompt: false
+          completion: false
+
+parkops:
+  mcp:
+    core-base-url: ${PARKOPS_CORE_BASE_URL:http://127.0.0.1:8080}
+    connect-timeout: 3s
+    response-timeout: 10s
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: never
+
+logging:
+  level:
+    cn.parkops.mcp: INFO

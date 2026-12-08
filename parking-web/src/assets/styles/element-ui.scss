@@ -1,0 +1,364 @@
+// cover some element-ui styles
+
+.el-breadcrumb__inner,
+.el-breadcrumb__inner a {
+  font-weight: 400 !important;
+}
+
+.el-upload {
+  input[type="file"] {
+    display: none !important;
+  }
+}
+
+.el-upload__input {
+  display: none;
+}
+
+.cell {
+  .el-tag {
+    margin-right: 0px;
+  }
+}
+
+.small-padding {
+  .cell {
+    padding-left: 5px;
+    padding-right: 5px;
+  }
+}
+
+.fixed-width {
+  .el-button--mini {
+    padding: 7px 10px;
+    width: 60px;
+  }
+}
+
+.status-col {
+  .cell {
+    padding: 0 10px;
+    text-align: center;
+
+    .el-tag {
+      margin-right: 0px;
+    }
+  }
+}
+
+// to fixed https://github.com/ElemeFE/element/issues/2461
+.el-dialog {
+  transform: none;
+  left: 0;
+  position: relative;
+  margin: 0 auto;
+}
+
+// refine element ui upload
+.upload-container {
+  .el-upload {
+    width: 100%;
+
+    .el-upload-dragger {
+      width: 100%;
+      height: 200px;
+    }
+  }
+}
+
+// dropdown
+.el-dropdown-menu {
+  a {
+    display: block
+  }
+}
+
+// fix date-picker ui bug in filter-item
+.el-range-editor.el-input__inner {
+  display: inline-flex !important;
+}
+
+// to fix el-date-picker css style
+.el-range-separator {
+  box-sizing: content-box;
+}
+
+.el-menu--collapse
+  > div
+  > .el-submenu
+  > .el-submenu__title
+  .el-submenu__icon-arrow {
+  display: none;
+}
+
+/* ============================================================
+   泊巡智助 · 全局视觉美化（基于 Element UI 2.x）
+   与登录页深蓝商务风保持统一，可随主题色切换
+   ============================================================ */
+
+/* ---- 全局细滚动条 ---- */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #c4cede;
+  border-radius: 4px;
+
+  &:hover {
+    background: #9fb0c9;
+  }
+}
+
+/* ---- 按钮 ---- */
+.el-button {
+  border-radius: 6px;
+  font-weight: 500;
+  transition: all .25s cubic-bezier(.4, 0, .2, 1);
+
+  &:not(.is-circle):not(.is-round) {
+    &:active {
+      transform: translateY(1px);
+    }
+  }
+}
+
+.el-button--primary {
+  &:hover,
+  &:focus {
+    background: lighten(#2d6db5, 6%);
+    border-color: lighten(#2d6db5, 6%);
+    box-shadow: 0 4px 12px rgba(45, 109, 181, .28);
+  }
+}
+
+/* ---- 输入框 / 选择器 / 日期 ---- */
+.el-input__inner,
+.el-textarea__inner,
+.el-select .el-input__inner {
+  border-radius: 6px;
+  transition: border-color .2s, box-shadow .2s;
+}
+
+.el-input__inner:focus,
+.el-textarea__inner:focus {
+  border-color: var(--current-color, #2d6db5);
+  box-shadow: 0 0 0 3px rgba(45, 109, 181, .10);
+}
+
+.el-select .el-input.is-focus .el-input__inner {
+  border-color: var(--current-color, #2d6db5);
+  box-shadow: 0 0 0 3px rgba(45, 109, 181, .10);
+}
+
+.el-date-editor.el-input__inner,
+.el-range-editor.el-input__inner {
+  border-radius: 6px;
+}
+
+.el-date-editor.is-active.el-input__inner,
+.el-date-editor.is-active .el-input__inner {
+  border-color: var(--current-color, #2d6db5);
+}
+
+/* ---- 表格 ---- */
+.el-table {
+  border-radius: 8px;
+  overflow: hidden;
+  font-size: 13px;
+
+  &::before {
+    background-color: #e6ebf3;
+  }
+
+  th.el-table__cell {
+    background: linear-gradient(180deg, #f7f9fd 0%, #eef2f9 100%);
+    color: #33415c;
+    font-weight: 600;
+    border-bottom: 1px solid #dfe6f0;
+  }
+
+  .el-table__body tr:hover > td.el-table__cell {
+    background: #f2f7fd;
+  }
+
+  .el-table__row--striped td.el-table__cell {
+    background: #fbfcfe;
+  }
+}
+
+/* ---- 卡片 ---- */
+.el-card {
+  border-radius: 8px;
+  border: 1px solid #e6ebf3;
+  box-shadow: 0 1px 4px rgba(15, 30, 61, .04) !important;
+  transition: box-shadow .25s;
+
+  &:hover {
+    box-shadow: 0 6px 20px rgba(15, 30, 61, .08) !important;
+  }
+
+  .el-card__header {
+    padding: 14px 20px;
+    font-weight: 600;
+    color: #25355a;
+    border-bottom: 1px solid #eef2f8;
+  }
+}
+
+/* ---- 分页 ---- */
+.el-pagination {
+  .el-pager li {
+    border-radius: 6px;
+    margin: 0 2px;
+    font-weight: 500;
+
+    &.active {
+      background: var(--current-color, #2d6db5);
+      color: #fff;
+    }
+  }
+
+  .btn-prev,
+  .btn-next {
+    border-radius: 6px;
+    margin: 0 2px;
+  }
+}
+
+/* ---- 弹窗 ---- */
+.el-dialog {
+  border-radius: 10px;
+  box-shadow: 0 12px 48px rgba(15, 30, 61, .18) !important;
+
+  .el-dialog__header {
+    padding: 18px 24px 14px;
+    border-bottom: 1px solid #eef2f8;
+
+    .el-dialog__title {
+      font-size: 16px;
+      font-weight: 600;
+      color: #25355a;
+    }
+  }
+
+  .el-dialog__body {
+    padding: 20px 24px !important;
+  }
+}
+
+/* ---- 抽屉 ---- */
+.el-drawer {
+  .el-drawer__header {
+    margin-bottom: 0;
+    padding: 16px 20px;
+    border-bottom: 1px solid #eef2f8;
+    color: #25355a;
+    font-weight: 600;
+  }
+}
+
+/* ---- 下拉菜单 / 气泡 ---- */
+.el-dropdown-menu {
+  border-radius: 8px;
+  box-shadow: 0 6px 24px rgba(15, 30, 61, .12);
+  padding: 6px;
+
+  .el-dropdown-menu__item {
+    border-radius: 6px;
+    font-size: 13px;
+
+    &:not(.is-disabled):hover {
+      background: #eef4fc;
+      color: var(--current-color, #2d6db5);
+    }
+  }
+}
+
+.el-select-dropdown,
+.el-popper[role="tooltip"],
+.el-tooltip__popper {
+  border-radius: 8px;
+}
+
+.el-popper.is-light {
+  border-radius: 8px;
+  box-shadow: 0 6px 24px rgba(15, 30, 61, .12);
+}
+
+/* ---- 消息 / 通知 ---- */
+.el-message {
+  border-radius: 8px;
+  box-shadow: 0 6px 24px rgba(15, 30, 61, .14);
+}
+
+.el-notification {
+  border-radius: 10px;
+  box-shadow: 0 8px 32px rgba(15, 30, 61, .16);
+}
+
+/* ---- 表单 ---- */
+.el-form--label-top .el-form-item__label,
+.el-form-item__label {
+  color: #4a5a78;
+  font-weight: 500;
+}
+
+.el-checkbox__input.is-checked .el-checkbox__inner,
+.el-radio__input.is-checked .el-radio__inner {
+  border-color: var(--current-color, #2d6db5);
+  background-color: var(--current-color, #2d6db5);
+}
+
+.el-checkbox__input.is-checked + .el-checkbox__label,
+.el-radio__input.is-checked + .el-radio__label {
+  color: var(--current-color, #2d6db5);
+}
+
+/* ---- 标签 ---- */
+.el-tag {
+  border-radius: 4px;
+}
+
+/* ---- 页签 tabs ---- */
+.el-tabs__item.is-active {
+  color: var(--current-color, #2d6db5);
+}
+
+.el-tabs__active-bar {
+  background-color: var(--current-color, #2d6db5);
+}
+
+/* ---- 面包屑 ---- */
+.el-breadcrumb {
+  .el-breadcrumb__separator {
+    color: #b6c2d6;
+    font-weight: 400;
+  }
+
+  .el-breadcrumb__inner {
+    color: #5a6a8a;
+  }
+}
+
+/* ---- 步骤条 ---- */
+.el-step__title.is-process {
+  color: var(--current-color, #2d6db5);
+  font-weight: 600;
+}
+
+/* ---- 开关 / 滑块 ---- */
+.el-switch.is-checked .el-switch__core {
+  border-color: var(--current-color, #2d6db5);
+  background-color: var(--current-color, #2d6db5);
+}
+
+/* ---- 加载进度条 ---- */
+#nprogress .bar {
+  background: var(--current-color, #2d6db5) !important;
+}

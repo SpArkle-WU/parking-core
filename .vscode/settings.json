@@ -1,0 +1,10 @@
+{
+    "java.configuration.runtimes": [
+        {
+            "name": "JavaSE-17",
+            "path": "E:/application/jdk17",
+            "default": true
+        }
+    ],
+    "java.jdt.ls.java.home": "E:/application/jdk17"
+}

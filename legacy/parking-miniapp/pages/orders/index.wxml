@@ -1,0 +1,10 @@
+<view class="page safe-bottom">
+  <view class="page-intro"><text class="page-title">停车订单</text><text class="page-desc">车辆进出和结算记录</text><text wx:if="{{demoMode}}" class="demo-tag">演示数据</text></view>
+  <view wx:if="{{loading}}" class="loading">正在加载订单...</view>
+  <view wx:for="{{orders}}" wx:key="id" class="order-card" data-item="{{item}}" bindtap="openOrder">
+    <view class="order-top"><text class="order-no">{{item.orderNo}}</text><text class="status {{item.status === '0' ? 'active' : item.status === '1' ? 'done' : 'cancel'}}">{{item.statusText}}</text></view>
+    <view class="order-main"><view><text class="plate">{{item.plateNo || '未识别车牌'}}</text><text class="spot">车位 {{item.spotCode || item.spotId || '--'}}</text></view><text class="fee">¥{{item.totalFee || '0.00'}}</text></view>
+    <view class="order-foot"><text>{{item.entryTime || '--'}}</text><text>{{item.payText}}</text></view>
+  </view>
+  <view wx:if="{{!orders.length && !loading}}" class="empty">暂无停车订单</view>
+</view>

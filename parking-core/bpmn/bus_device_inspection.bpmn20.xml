@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<definitions xmlns="http://www.omg.org/spec/BPMN/20100524/MODEL"
+             xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+             xmlns:bpmndi="http://www.omg.org/spec/BPMN/20100524/DI"
+             xmlns:omgdc="http://www.omg.org/spec/DD/20100524/DC"
+             xmlns:omgdi="http://www.omg.org/spec/DD/20100524/DI"
+             xmlns:activiti="http://activiti.org/bpmn"
+             targetNamespace="http://www.activiti.org/processdef">
+  <process id="bus_device_inspection" name="设备巡检工单审批流程" isExecutable="true">
+
+    <startEvent id="sid-start" name="发起巡检工单"/>
+
+    <userTask id="sid-supervisor-approve" name="运维主管审批"
+              activiti:assignee="${assigneeId}"/>
+
+    <exclusiveGateway id="sid-gateway" name="审批判断"/>
+
+    <userTask id="sid-confirm" name="巡检结果确认"
+              activiti:assignee="${assigneeId}"/>
+
+    <exclusiveGateway id="sid-confirm-gateway" name="结果确认判断"/>
+
+    <endEvent id="sid-end-approved" name="巡检完成"/>
+    <endEvent id="sid-end-rejected" name="审批驳回"/>
+
+    <sequenceFlow id="flow1" sourceRef="sid-start" targetRef="sid-supervisor-approve"/>
+    <sequenceFlow id="flow2" sourceRef="sid-supervisor-approve" targetRef="sid-gateway"/>
+    <sequenceFlow id="flow3" sourceRef="sid-gateway" targetRef="sid-confirm">
+      <conditionExpression xsi:type="tFormalExpression"><![CDATA[${isPass == true}]]></conditionExpression>
+    </sequenceFlow>
+    <sequenceFlow id="flow4" sourceRef="sid-gateway" targetRef="sid-end-rejected">
+      <conditionExpression xsi:type="tFormalExpression"><![CDATA[${isPass == false}]]></conditionExpression>
+    </sequenceFlow>
+    <sequenceFlow id="flow5" sourceRef="sid-confirm" targetRef="sid-confirm-gateway"/>
+    <sequenceFlow id="flow6" sourceRef="sid-confirm-gateway" targetRef="sid-end-approved">
+      <conditionExpression xsi:type="tFormalExpression"><![CDATA[${isPass == true}]]></conditionExpression>
+    </sequenceFlow>
+    <sequenceFlow id="flow7" sourceRef="sid-confirm-gateway" targetRef="sid-supervisor-approve">
+      <conditionExpression xsi:type="tFormalExpression"><![CDATA[${isPass == false}]]></conditionExpression>
+    </sequenceFlow>
+
+  </process>
+</definitions>

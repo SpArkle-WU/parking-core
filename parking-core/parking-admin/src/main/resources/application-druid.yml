@@ -1,0 +1,44 @@
+spring:
+    datasource:
+        driverClassName: com.mysql.cj.jdbc.Driver
+        druid:
+            connectTimeout: 30000
+            filter:
+                stat:
+                    enabled: true
+                    log-slow-sql: true
+                    merge-sql: true
+                    slow-sql-millis: 1000
+                wall:
+                    config:
+                        multi-statement-allow: true
+            initialSize: 5
+            master:
+                password: '002004'
+                url: jdbc:mysql://localhost:3306/parking-core?useUnicode=true&characterEncoding=utf8&zeroDateTimeBehavior=convertToNull&useSSL=true&serverTimezone=GMT%2B8&nullCatalogMeansCurrent=true
+                username: root
+            maxActive: 20
+            maxEvictableIdleTimeMillis: 900000
+            maxWait: 60000
+            minEvictableIdleTimeMillis: 300000
+            minIdle: 10
+            slave:
+                enabled: false
+                password: 'null'
+                url: 'null'
+                username: 'null'
+            socketTimeout: 60000
+            statViewServlet:
+                allow: 'null'
+                enabled: true
+                login-password: ''
+                login-username: vehiclecove
+                url-pattern: /druid/*
+            testOnBorrow: false
+            testOnReturn: false
+            testWhileIdle: true
+            timeBetweenEvictionRunsMillis: 60000
+            validationQuery: SELECT 1 FROM DUAL
+            webStatFilter:
+                enabled: true
+        type: com.alibaba.druid.pool.DruidDataSource

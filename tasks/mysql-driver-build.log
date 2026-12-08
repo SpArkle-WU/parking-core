@@ -1,0 +1,23 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] ----------------------< cn.parkops:packing-agent >----------------------
+[INFO] Building ParkOps Agent Service 0.1.0-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] The POM for com.mysql:mysql-connector-j:jar:9.6.0 is missing, no dependency information available
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD FAILURE
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  2.057 s
+[INFO] Finished at: 2026-09-26T08:42:46+08:00
+[INFO] ------------------------------------------------------------------------
+[ERROR] Failed to execute goal on project packing-agent: Could not resolve dependencies for project cn.parkops:packing-agent:jar:0.1.0-SNAPSHOT
+[ERROR] dependency: com.mysql:mysql-connector-j:jar:9.6.0 (runtime)
+[ERROR] 	Cannot access aliyun-public (https://maven.aliyun.com/repository/public) in offline mode and the artifact com.mysql:mysql-connector-j:jar:9.6.0 has not been downloaded from it before.
+[ERROR] -> [Help 1]
+[ERROR] 
+[ERROR] To see the full stack trace of the errors, re-run Maven with the -e switch.
+[ERROR] Re-run Maven using the -X switch to enable full debug logging.
+[ERROR] 
+[ERROR] For more information about the errors and possible solutions, please read the following articles:
+[ERROR] [Help 1] http://cwiki.apache.org/confluence/display/MAVEN/DependencyResolutionException

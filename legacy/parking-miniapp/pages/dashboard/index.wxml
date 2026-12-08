@@ -1,0 +1,27 @@
+<view class="page safe-bottom">
+  <view class="hero">
+    <view class="hero-title">{{garageName}}</view>
+    <view class="hero-meta">实时车位监控 · {{lastUpdated}} 更新</view>
+    <view class="connection"><view class="connection-dot {{wsConnected ? 'online' : ''}}"></view>{{wsConnected ? '实时连接中' : (demoMode ? '演示数据' : '轮询模式')}}</view>
+  </view>
+
+  <view class="stats-grid">
+    <view class="stat-card total"><text class="stat-number">{{stats.total || 0}}</text><text class="stat-label">总车位</text></view>
+    <view class="stat-card available"><text class="stat-number">{{stats.available || 0}}</text><text class="stat-label">空闲</text></view>
+    <view class="stat-card occupied"><text class="stat-number">{{stats.occupied || 0}}</text><text class="stat-label">占用</text></view>
+    <view class="stat-card warning"><text class="stat-number">{{stats.maintenance || 0}}</text><text class="stat-label">维修</text></view>
+  </view>
+
+  <view wx:if="{{alertMessage}}" class="alert-banner"><text class="alert-icon">!</text><text>{{alertMessage}}</text></view>
+
+  <view class="section-head"><view><text class="section-title">车位分布</text><text class="section-subtitle">点击查看当前车辆信息</text></view><button class="link-button" bindtap="loadDashboard">刷新</button></view>
+  <view class="spot-grid">
+    <view wx:for="{{spots}}" wx:key="id" class="spot {{item.statusClass}}" data-spot="{{item}}" bindtap="onSpotTap">
+      <text class="spot-code">{{item.spotCode}}</text><text class="spot-state">{{item.statusText}}</text><text wx:if="{{item.plateNo}}" class="spot-plate">{{item.plateNo}}</text>
+    </view>
+    <view wx:if="{{!spots.length && !loading}}" class="empty">暂无车位数据</view>
+  </view>
+  <view wx:if="{{loading}}" class="loading">正在刷新车位状态...</view>
+
+  <view class="quick-card" bindtap="goOrders"><view><text class="quick-title">停车订单</text><text class="quick-desc">查看进行中和已完成的停车记录</text></view><text class="arrow">›</text></view>
+</view>

@@ -1,0 +1,17 @@
+<view class="page safe-bottom">
+  <view class="profile-head"><view class="avatar">泊</view><view><text class="profile-title">云泊车海</text><text class="profile-desc">多维传感智慧停车场</text></view></view>
+  <view class="section-title">后端连接</view>
+  <view class="panel">
+    <view class="login-state"><text>JWT 状态</text><text class="state {{loggedIn ? 'on' : 'off'}}">{{loggedIn ? '已配置' : '未配置'}}</text></view>
+    <input class="token-input" value="{{token}}" password placeholder="粘贴后端登录返回的 JWT" bindinput="onTokenInput" />
+    <button class="primary-button" bindtap="saveToken">保存 Token</button>
+  </view>
+  <view class="section-title account-title">账号登录</view>
+  <view class="panel">
+    <input class="form-input" value="{{username}}" placeholder="用户名" bindinput="onUsernameInput" />
+    <input class="form-input" password value="{{password}}" placeholder="密码" bindinput="onPasswordInput" />
+    <button class="primary-button" loading="{{submitting}}" bindtap="login">登录后端</button>
+  </view>
+  <button wx:if="{{loggedIn}}" class="logout-button" bindtap="logout">退出登录</button>
+  <view class="tip">开发阶段可直接使用演示数据；联调接口时请配置后端地址、合法域名和 JWT。</view>
+</view>

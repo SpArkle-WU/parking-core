@@ -1,0 +1,287 @@
+[INFO] Scanning for projects...
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Build Order:
+[INFO] 
+[INFO] ParkOps Parking Core                                               [pom]
+[INFO] parking-common                                                     [jar]
+[INFO] parking-system                                                     [jar]
+[INFO] parking-framework                                                  [jar]
+[INFO] parking-quartz                                                     [jar]
+[INFO] parking-business                                                   [jar]
+[INFO] parking-admin                                                      [jar]
+[INFO] 
+[INFO] ----------------------< cn.wolfcode:parking-core >----------------------
+[INFO] Building ParkOps Parking Core 3.9.2                                [1/7]
+[INFO]   from pom.xml
+[INFO] --------------------------------[ pom ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ parking-core ---
+[INFO] 
+[INFO] ---------------------< cn.wolfcode:parking-common >---------------------
+[INFO] Building parking-common 3.9.2                                      [2/7]
+[INFO]   from parking-common\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ parking-common ---
+[INFO] Deleting D:\JavaProjects\parking-core\parking-core\parking-common\target
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ parking-common ---
+[INFO] skip non existing resourceDirectory D:\JavaProjects\parking-core\parking-core\parking-common\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ parking-common ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 110 source files with javac [debug release 8] to target\classes
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ parking-common ---
+[INFO] skip non existing resourceDirectory D:\JavaProjects\parking-core\parking-core\parking-common\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ parking-common ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ parking-common ---
+[INFO] No tests to run.
+[INFO] 
+[INFO] --- jar:3.5.0:jar (default-jar) @ parking-common ---
+[INFO] Building jar: D:\JavaProjects\parking-core\parking-core\parking-common\target\parking-common-3.9.2.jar
+[INFO] 
+[INFO] ---------------------< cn.wolfcode:parking-system >---------------------
+[INFO] Building parking-system 3.9.2                                      [3/7]
+[INFO]   from parking-system\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ parking-system ---
+[INFO] Deleting D:\JavaProjects\parking-core\parking-core\parking-system\target
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ parking-system ---
+[INFO] Copying 16 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ parking-system ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 56 source files with javac [debug release 8] to target\classes
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ parking-system ---
+[INFO] skip non existing resourceDirectory D:\JavaProjects\parking-core\parking-core\parking-system\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ parking-system ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ parking-system ---
+[INFO] No tests to run.
+[INFO] 
+[INFO] --- jar:3.5.0:jar (default-jar) @ parking-system ---
+[INFO] Building jar: D:\JavaProjects\parking-core\parking-core\parking-system\target\parking-system-3.9.2.jar
+[INFO] 
+[INFO] -------------------< cn.wolfcode:parking-framework >--------------------
+[INFO] Building parking-framework 3.9.2                                   [4/7]
+[INFO]   from parking-framework\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ parking-framework ---
+[INFO] Deleting D:\JavaProjects\parking-core\parking-core\parking-framework\target
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ parking-framework ---
+[INFO] skip non existing resourceDirectory D:\JavaProjects\parking-core\parking-core\parking-framework\src\main\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ parking-framework ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 45 source files with javac [debug release 8] to target\classes
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ parking-framework ---
+[INFO] skip non existing resourceDirectory D:\JavaProjects\parking-core\parking-core\parking-framework\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ parking-framework ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ parking-framework ---
+[INFO] No tests to run.
+[INFO] 
+[INFO] --- jar:3.5.0:jar (default-jar) @ parking-framework ---
+[INFO] Building jar: D:\JavaProjects\parking-core\parking-core\parking-framework\target\parking-framework-3.9.2.jar
+[INFO] 
+[INFO] ---------------------< cn.wolfcode:parking-quartz >---------------------
+[INFO] Building parking-quartz 3.9.2                                      [5/7]
+[INFO]   from parking-quartz\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ parking-quartz ---
+[INFO] Deleting D:\JavaProjects\parking-core\parking-core\parking-quartz\target
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ parking-quartz ---
+[INFO] Copying 2 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ parking-quartz ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 18 source files with javac [debug release 8] to target\classes
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ parking-quartz ---
+[INFO] skip non existing resourceDirectory D:\JavaProjects\parking-core\parking-core\parking-quartz\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ parking-quartz ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ parking-quartz ---
+[INFO] No tests to run.
+[INFO] 
+[INFO] --- jar:3.5.0:jar (default-jar) @ parking-quartz ---
+[INFO] Building jar: D:\JavaProjects\parking-core\parking-core\parking-quartz\target\parking-quartz-3.9.2.jar
+[INFO] 
+[INFO] --------------------< cn.wolfcode:parking-business >--------------------
+[INFO] Building parking-business 3.9.2                                    [6/7]
+[INFO]   from parking-business\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] The artifact mysql:mysql-connector-java:jar:8.0.33 has been relocated to com.mysql:mysql-connector-j:jar:8.0.33: MySQL Connector/J artifacts moved to reverse-DNS compliant Maven 2+ coordinates.
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ parking-business ---
+[INFO] Deleting D:\JavaProjects\parking-core\parking-core\parking-business\target
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ parking-business ---
+[INFO] Copying 7 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ parking-business ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 130 source files with javac [debug release 8] to target\classes
+[WARNING] /D:/JavaProjects/parking-core/parking-core/parking-business/src/main/java/cn/wolfcode/business/domain/AgentRuntimeConfig.java:[12,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /D:/JavaProjects/parking-core/parking-core/parking-business/src/main/java/cn/wolfcode/business/domain/RagKnowledgeDocument.java:[14,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[WARNING] /D:/JavaProjects/parking-core/parking-core/parking-business/src/main/java/cn/wolfcode/business/domain/AgentPromptConfig.java:[10,1] Generating equals/hashCode implementation but without a call to superclass, even though this class does not extend java.lang.Object. If this is intentional, add '@EqualsAndHashCode(callSuper=false)' to your type.
+[INFO] /D:/JavaProjects/parking-core/parking-core/parking-business/src/main/java/cn/wolfcode/business/service/impl/BusInspectionOrderServiceImpl.java: D:\JavaProjects\parking-core\parking-core\parking-business\src\main\java\cn\wolfcode\business\service\impl\BusInspectionOrderServiceImpl.java使用或覆盖了已过时的 API。
+[INFO] /D:/JavaProjects/parking-core/parking-core/parking-business/src/main/java/cn/wolfcode/business/service/impl/BusInspectionOrderServiceImpl.java: 有关详细信息, 请使用 -Xlint:deprecation 重新编译。
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ parking-business ---
+[INFO] skip non existing resourceDirectory D:\JavaProjects\parking-core\parking-core\parking-business\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ parking-business ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 12 source files with javac [debug release 8] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.2.5:test (default-test) @ parking-business ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running cn.wolfcode.business.config.IncidentAutomationCoordinatorTest
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.759 s -- in cn.wolfcode.business.config.IncidentAutomationCoordinatorTest
+[INFO] Running cn.wolfcode.business.security.AssetIntegrityTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.162 s -- in cn.wolfcode.business.security.AssetIntegrityTest
+[INFO] Running cn.wolfcode.business.security.GarageAccessTest
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.037 s -- in cn.wolfcode.business.security.GarageAccessTest
+[INFO] Running cn.wolfcode.business.security.GarageScopedServiceTest
+01:56:24.084 [main] DEBUG org.apache.ibatis.logging.LogFactory - Logging initialized using 'class org.apache.ibatis.logging.slf4j.Slf4jImpl' adapter.
+01:56:24.088 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'baseMapper' of type [null] on target object [cn.wolfcode.business.security.GarageScopedServiceTest$Devices@15dc339f] or target class [class cn.wolfcode.business.security.GarageScopedServiceTest$Devices] to value [Mock for BusDeviceMapper, hashCode: 883735648]
+01:56:24.089 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'garageAccess' of type [null] on target object [cn.wolfcode.business.security.GarageScopedServiceTest$Devices@15dc339f] or target class [class cn.wolfcode.business.security.GarageScopedServiceTest$Devices] to value [Mock for GarageAccess, hashCode: 1905114489]
+01:56:24.094 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'assetIntegrity' of type [null] on target object [cn.wolfcode.business.security.GarageScopedServiceTest$Devices@15dc339f] or target class [class cn.wolfcode.business.security.GarageScopedServiceTest$Devices] to value [Mock for AssetIntegrity, hashCode: 1151772302]
+01:56:24.098 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'baseMapper' of type [null] on target object [cn.wolfcode.business.security.GarageScopedServiceTest$Devices@79316f3a] or target class [class cn.wolfcode.business.security.GarageScopedServiceTest$Devices] to value [Mock for BusDeviceMapper, hashCode: 941453849]
+01:56:24.099 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'garageAccess' of type [null] on target object [cn.wolfcode.business.security.GarageScopedServiceTest$Devices@79316f3a] or target class [class cn.wolfcode.business.security.GarageScopedServiceTest$Devices] to value [Mock for GarageAccess, hashCode: 1241395522]
+01:56:24.100 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'assetIntegrity' of type [null] on target object [cn.wolfcode.business.security.GarageScopedServiceTest$Devices@79316f3a] or target class [class cn.wolfcode.business.security.GarageScopedServiceTest$Devices] to value [Mock for AssetIntegrity, hashCode: 335466988]
+01:56:24.108 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'baseMapper' of type [null] on target object [cn.wolfcode.business.security.GarageScopedServiceTest$Devices@760245e1] or target class [class cn.wolfcode.business.security.GarageScopedServiceTest$Devices] to value [Mock for BusDeviceMapper, hashCode: 835631769]
+01:56:24.109 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'garageAccess' of type [null] on target object [cn.wolfcode.business.security.GarageScopedServiceTest$Devices@760245e1] or target class [class cn.wolfcode.business.security.GarageScopedServiceTest$Devices] to value [Mock for GarageAccess, hashCode: 43368234]
+01:56:24.109 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'assetIntegrity' of type [null] on target object [cn.wolfcode.business.security.GarageScopedServiceTest$Devices@760245e1] or target class [class cn.wolfcode.business.security.GarageScopedServiceTest$Devices] to value [Mock for AssetIntegrity, hashCode: 197107207]
+01:56:24.115 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'baseMapper' of type [null] on target object [cn.wolfcode.business.security.GarageScopedServiceTest$Devices@72825400] or target class [class cn.wolfcode.business.security.GarageScopedServiceTest$Devices] to value [Mock for BusDeviceMapper, hashCode: 435034854]
+01:56:24.115 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'garageAccess' of type [null] on target object [cn.wolfcode.business.security.GarageScopedServiceTest$Devices@72825400] or target class [class cn.wolfcode.business.security.GarageScopedServiceTest$Devices] to value [Mock for GarageAccess, hashCode: 1594981181]
+01:56:24.115 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'assetIntegrity' of type [null] on target object [cn.wolfcode.business.security.GarageScopedServiceTest$Devices@72825400] or target class [class cn.wolfcode.business.security.GarageScopedServiceTest$Devices] to value [Mock for AssetIntegrity, hashCode: 292856581]
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.056 s -- in cn.wolfcode.business.security.GarageScopedServiceTest
+[INFO] Running cn.wolfcode.business.security.SocketAccessTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.138 s -- in cn.wolfcode.business.security.SocketAccessTest
+[INFO] Running cn.wolfcode.business.service.AgentEvaluationServiceTest
+[INFO] Tests run: 1, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.010 s -- in cn.wolfcode.business.service.AgentEvaluationServiceTest
+[INFO] Running cn.wolfcode.business.service.AlarmEventServiceTest
+01:56:24.279 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'baseMapper' of type [null] on target object [cn.wolfcode.business.service.AlarmEventService@63538bb4] or target class [class cn.wolfcode.business.service.AlarmEventService] to value [Mock for AlarmEventMapper, hashCode: 1515248124]
+01:56:24.280 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'garageAccess' of type [null] on target object [cn.wolfcode.business.service.AlarmEventService@63538bb4] or target class [class cn.wolfcode.business.service.AlarmEventService] to value [Mock for GarageAccess, hashCode: 275609562]
+01:56:24.291 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'baseMapper' of type [null] on target object [cn.wolfcode.business.service.AlarmEventService@795f5d51] or target class [class cn.wolfcode.business.service.AlarmEventService] to value [Mock for AlarmEventMapper, hashCode: 883862737]
+01:56:24.291 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'garageAccess' of type [null] on target object [cn.wolfcode.business.service.AlarmEventService@795f5d51] or target class [class cn.wolfcode.business.service.AlarmEventService] to value [Mock for GarageAccess, hashCode: 1409712092]
+01:56:24.303 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'baseMapper' of type [null] on target object [cn.wolfcode.business.service.AlarmEventService@423c5404] or target class [class cn.wolfcode.business.service.AlarmEventService] to value [Mock for AlarmEventMapper, hashCode: 1481886288]
+01:56:24.304 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'garageAccess' of type [null] on target object [cn.wolfcode.business.service.AlarmEventService@423c5404] or target class [class cn.wolfcode.business.service.AlarmEventService] to value [Mock for GarageAccess, hashCode: 437098149]
+01:56:24.309 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'baseMapper' of type [null] on target object [cn.wolfcode.business.service.AlarmEventService@5a02bfe3] or target class [class cn.wolfcode.business.service.AlarmEventService] to value [Mock for AlarmEventMapper, hashCode: 2050907347]
+01:56:24.310 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'garageAccess' of type [null] on target object [cn.wolfcode.business.service.AlarmEventService@5a02bfe3] or target class [class cn.wolfcode.business.service.AlarmEventService] to value [Mock for GarageAccess, hashCode: 1014565006]
+[INFO] Tests run: 4, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.041 s -- in cn.wolfcode.business.service.AlarmEventServiceTest
+[INFO] Running cn.wolfcode.business.service.impl.BusBpmnInfoServiceImplTest
+[INFO] Tests run: 7, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.154 s -- in cn.wolfcode.business.service.impl.BusBpmnInfoServiceImplTest
+[INFO] Running cn.wolfcode.business.service.impl.SensorAlarmEvaluationTest
+01:56:24.490 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Invoking method 'evaluateAlarmLevel' on target object [cn.wolfcode.business.service.impl.BusSensorDataServiceImpl@2fd39436] or target class [null] with arguments {BusSensor(id=null, garageId=null, deviceId=null, areaId=null, spotId=null, sensorName=null, sensorType=03, deviceCode=null, apiKey=null, location=null, thresholdWarn=null, thresholdAlarm=null, status=null, lastReportTime=null, isDelete=null, createBy=null, createTime=null, updateBy=null, updateTime=null, remark=null, params={}, garageName=null, spotCode=null), 1}
+01:56:24.490 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Invoking method 'evaluateAlarmLevel' on target object [cn.wolfcode.business.service.impl.BusSensorDataServiceImpl@2fd39436] or target class [null] with arguments {BusSensor(id=null, garageId=null, deviceId=null, areaId=null, spotId=null, sensorName=null, sensorType=03, deviceCode=null, apiKey=null, location=null, thresholdWarn=null, thresholdAlarm=null, status=null, lastReportTime=null, isDelete=null, createBy=null, createTime=null, updateBy=null, updateTime=null, remark=null, params={}, garageName=null, spotCode=null), 0}
+01:56:24.490 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Invoking method 'evaluateAlarmLevel' on target object [cn.wolfcode.business.service.impl.BusSensorDataServiceImpl@2fd39436] or target class [null] with arguments {BusSensor(id=null, garageId=null, deviceId=null, areaId=null, spotId=null, sensorName=null, sensorType=03, deviceCode=null, apiKey=null, location=null, thresholdWarn=null, thresholdAlarm=null, status=null, lastReportTime=null, isDelete=null, createBy=null, createTime=null, updateBy=null, updateTime=null, remark=null, params={}, garageName=null, spotCode=null), broken}
+01:56:24.492 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Invoking method 'evaluateAlarmLevel' on target object [cn.wolfcode.business.service.impl.BusSensorDataServiceImpl@26be9a6] or target class [null] with arguments {BusSensor(id=null, garageId=null, deviceId=null, areaId=null, spotId=null, sensorName=null, sensorType=null, deviceCode=null, apiKey=null, location=null, thresholdWarn=50, thresholdAlarm=null, status=null, lastReportTime=null, isDelete=null, createBy=null, createTime=null, updateBy=null, updateTime=null, remark=null, params={}, garageName=null, spotCode=null), 50}
+01:56:24.492 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Invoking method 'evaluateAlarmLevel' on target object [cn.wolfcode.business.service.impl.BusSensorDataServiceImpl@26be9a6] or target class [null] with arguments {BusSensor(id=null, garageId=null, deviceId=null, areaId=null, spotId=null, sensorName=null, sensorType=null, deviceCode=null, apiKey=null, location=null, thresholdWarn=50, thresholdAlarm=null, status=null, lastReportTime=null, isDelete=null, createBy=null, createTime=null, updateBy=null, updateTime=null, remark=null, params={}, garageName=null, spotCode=null), broken}
+01:56:24.492 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Invoking method 'evaluateAlarmLevel' on target object [cn.wolfcode.business.service.impl.BusSensorDataServiceImpl@26be9a6] or target class [null] with arguments {BusSensor(id=null, garageId=null, deviceId=null, areaId=null, spotId=null, sensorName=null, sensorType=null, deviceCode=null, apiKey=null, location=null, thresholdWarn=50, thresholdAlarm=null, status=null, lastReportTime=null, isDelete=null, createBy=null, createTime=null, updateBy=null, updateTime=null, remark=null, params={}, garageName=null, spotCode=null), null}
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.008 s -- in cn.wolfcode.business.service.impl.SensorAlarmEvaluationTest
+[INFO] Running cn.wolfcode.business.service.impl.SensorHeartbeatTest
+01:56:24.495 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'baseMapper' of type [null] on target object [cn.wolfcode.business.service.impl.BusSensorServiceImpl@5b0dbfb] or target class [class cn.wolfcode.business.service.impl.BusSensorServiceImpl] to value [Mock for BusSensorMapper, hashCode: 127401209]
+01:56:24.498 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'baseMapper' of type [null] on target object [cn.wolfcode.business.service.impl.BusSensorServiceImpl@16bd7ae1] or target class [class cn.wolfcode.business.service.impl.BusSensorServiceImpl] to value [Mock for BusSensorMapper, hashCode: 366023886]
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.006 s -- in cn.wolfcode.business.service.impl.SensorHeartbeatTest
+[INFO] Running cn.wolfcode.business.service.OperationsIncidentServiceTest
+01:56:24.585 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'baseMapper' of type [null] on target object [cn.wolfcode.business.service.OperationsIncidentService@f559c74] or target class [class cn.wolfcode.business.service.OperationsIncidentService] to value [Mock for OperationsIncidentMapper, hashCode: 1913607906]
+01:56:24.586 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'garageAccess' of type [null] on target object [cn.wolfcode.business.service.OperationsIncidentService@f559c74] or target class [class cn.wolfcode.business.service.OperationsIncidentService] to value [Mock for GarageAccess, hashCode: 1735608827]
+01:56:24.586 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'assetIntegrity' of type [null] on target object [cn.wolfcode.business.service.OperationsIncidentService@f559c74] or target class [class cn.wolfcode.business.service.OperationsIncidentService] to value [Mock for AssetIntegrity, hashCode: 1147588445]
+01:56:24.766 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'baseMapper' of type [null] on target object [cn.wolfcode.business.service.OperationsIncidentService@91a2543] or target class [class cn.wolfcode.business.service.OperationsIncidentService] to value [Mock for OperationsIncidentMapper, hashCode: 1114834984]
+01:56:24.767 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'garageAccess' of type [null] on target object [cn.wolfcode.business.service.OperationsIncidentService@91a2543] or target class [class cn.wolfcode.business.service.OperationsIncidentService] to value [Mock for GarageAccess, hashCode: 415758005]
+01:56:24.767 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'assetIntegrity' of type [null] on target object [cn.wolfcode.business.service.OperationsIncidentService@91a2543] or target class [class cn.wolfcode.business.service.OperationsIncidentService] to value [Mock for AssetIntegrity, hashCode: 1654355983]
+01:56:24.780 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'baseMapper' of type [null] on target object [cn.wolfcode.business.service.OperationsIncidentService@7cdb7fc] or target class [class cn.wolfcode.business.service.OperationsIncidentService] to value [Mock for OperationsIncidentMapper, hashCode: 1380933285]
+01:56:24.780 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'garageAccess' of type [null] on target object [cn.wolfcode.business.service.OperationsIncidentService@7cdb7fc] or target class [class cn.wolfcode.business.service.OperationsIncidentService] to value [Mock for GarageAccess, hashCode: 1483228092]
+01:56:24.780 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'assetIntegrity' of type [null] on target object [cn.wolfcode.business.service.OperationsIncidentService@7cdb7fc] or target class [class cn.wolfcode.business.service.OperationsIncidentService] to value [Mock for AssetIntegrity, hashCode: 387137936]
+01:56:24.787 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'baseMapper' of type [null] on target object [cn.wolfcode.business.service.OperationsIncidentService@67e77f52] or target class [class cn.wolfcode.business.service.OperationsIncidentService] to value [Mock for OperationsIncidentMapper, hashCode: 2125274496]
+01:56:24.787 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'garageAccess' of type [null] on target object [cn.wolfcode.business.service.OperationsIncidentService@67e77f52] or target class [class cn.wolfcode.business.service.OperationsIncidentService] to value [Mock for GarageAccess, hashCode: 488372159]
+01:56:24.788 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'assetIntegrity' of type [null] on target object [cn.wolfcode.business.service.OperationsIncidentService@67e77f52] or target class [class cn.wolfcode.business.service.OperationsIncidentService] to value [Mock for AssetIntegrity, hashCode: 293749050]
+01:56:24.798 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'baseMapper' of type [null] on target object [cn.wolfcode.business.service.OperationsIncidentService@50dc49e1] or target class [class cn.wolfcode.business.service.OperationsIncidentService] to value [Mock for OperationsIncidentMapper, hashCode: 1695161087]
+01:56:24.799 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'garageAccess' of type [null] on target object [cn.wolfcode.business.service.OperationsIncidentService@50dc49e1] or target class [class cn.wolfcode.business.service.OperationsIncidentService] to value [Mock for GarageAccess, hashCode: 1001114349]
+01:56:24.799 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'assetIntegrity' of type [null] on target object [cn.wolfcode.business.service.OperationsIncidentService@50dc49e1] or target class [class cn.wolfcode.business.service.OperationsIncidentService] to value [Mock for AssetIntegrity, hashCode: 731802107]
+01:56:24.805 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'baseMapper' of type [null] on target object [cn.wolfcode.business.service.OperationsIncidentService@2c579202] or target class [class cn.wolfcode.business.service.OperationsIncidentService] to value [Mock for OperationsIncidentMapper, hashCode: 1238292935]
+01:56:24.805 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'garageAccess' of type [null] on target object [cn.wolfcode.business.service.OperationsIncidentService@2c579202] or target class [class cn.wolfcode.business.service.OperationsIncidentService] to value [Mock for GarageAccess, hashCode: 298295476]
+01:56:24.806 [main] DEBUG org.springframework.test.util.ReflectionTestUtils - Setting field 'assetIntegrity' of type [null] on target object [cn.wolfcode.business.service.OperationsIncidentService@2c579202] or target class [class cn.wolfcode.business.service.OperationsIncidentService] to value [Mock for AssetIntegrity, hashCode: 1978471002]
+[INFO] Tests run: 6, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.308 s -- in cn.wolfcode.business.service.OperationsIncidentServiceTest
+[INFO] Running cn.wolfcode.business.service.ParkingDatabaseTest
+[WARNING] Tests run: 4, Failures: 0, Errors: 0, Skipped: 4, Time elapsed: 0 s -- in cn.wolfcode.business.service.ParkingDatabaseTest
+[INFO] 
+[INFO] Results:
+[INFO] 
+[WARNING] Tests run: 40, Failures: 0, Errors: 0, Skipped: 4
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.5.0:jar (default-jar) @ parking-business ---
+[INFO] Building jar: D:\JavaProjects\parking-core\parking-core\parking-business\target\parking-business-3.9.2.jar
+[INFO] 
+[INFO] ---------------------< cn.wolfcode:parking-admin >----------------------
+[INFO] Building parking-admin 3.9.2                                       [7/7]
+[INFO]   from parking-admin\pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[WARNING] The artifact mysql:mysql-connector-java:jar:8.0.33 has been relocated to com.mysql:mysql-connector-j:jar:8.0.33: MySQL Connector/J artifacts moved to reverse-DNS compliant Maven 2+ coordinates.
+[INFO] 
+[INFO] --- clean:3.2.0:clean (default-clean) @ parking-admin ---
+[INFO] Deleting D:\JavaProjects\parking-core\parking-core\parking-admin\target
+[INFO] 
+[INFO] --- resources:3.4.0:resources (default-resources) @ parking-admin ---
+[INFO] Copying 7 resources from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.13.0:compile (default-compile) @ parking-admin ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 24 source files with javac [debug release 8] to target\classes
+[INFO] 
+[INFO] --- resources:3.4.0:testResources (default-testResources) @ parking-admin ---
+[INFO] skip non existing resourceDirectory D:\JavaProjects\parking-core\parking-core\parking-admin\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.13.0:testCompile (default-testCompile) @ parking-admin ---
+[INFO] No sources to compile
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ parking-admin ---
+[INFO] No tests to run.
+[INFO] 
+[INFO] --- jar:3.5.0:jar (default-jar) @ parking-admin ---
+[INFO] Building jar: D:\JavaProjects\parking-core\parking-core\parking-admin\target\parking-admin.jar
+[INFO] 
+[INFO] --- spring-boot:2.5.15:repackage (default) @ parking-admin ---
+[INFO] Replacing main artifact with repackaged archive
+[INFO] ------------------------------------------------------------------------
+[INFO] Reactor Summary for ParkOps Parking Core 3.9.2:
+[INFO] 
+[INFO] ParkOps Parking Core ............................... SUCCESS [  0.971 s]
+[INFO] parking-common ..................................... SUCCESS [ 16.398 s]
+[INFO] parking-system ..................................... SUCCESS [  2.555 s]
+[INFO] parking-framework .................................. SUCCESS [  6.054 s]
+[INFO] parking-quartz ..................................... SUCCESS [  2.120 s]
+[INFO] parking-business ................................... SUCCESS [ 23.808 s]
+[INFO] parking-admin ...................................... SUCCESS [ 11.813 s]
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  01:05 min
+[INFO] Finished at: 2026-09-26T01:56:36+08:00
+[INFO] ------------------------------------------------------------------------

@@ -1,0 +1,20 @@
+# Java and frontend build output
+**/target/
+**/node_modules/
+parking-web/dist/
+
+# Local build and generated workspaces
+.work/
+.workbuddy/
+.trae-html-share-packages/
+unpacked-resume/
+elasticsearch-8.18.8/
+
+# Local runtime and build logs
+/logs/*.log
+/logs/*.err.log
+/logs/*.out.log
+/logs/*.dumpstream
+
+# Temporary local exports
+parking-web/_svg*.txt

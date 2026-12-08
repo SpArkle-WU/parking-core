@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="UTF-8" ?>
+<!DOCTYPE mapper
+        PUBLIC "-//mybatis.org//DTD Mapper 3.0//EN"
+        "http://mybatis.org/dtd/mybatis-3-mapper.dtd">
+<mapper namespace="cn.wolfcode.business.mapper.BusBpmnInfoMapper">
+
+    <resultMap type="BusBpmnInfo" id="BusBpmnInfoResult">
+        <result property="id" column="id"/>
+        <result property="bpmnLabel" column="bpmn_label"/>
+        <result property="bpmnType" column="bpmn_type"/>
+        <result property="processDefinitionKey" column="process_definition_key"/>
+        <result property="deployTime" column="deploy_time"/>
+        <result property="version" column="version"/>
+        <result property="info" column="info"/>
+    </resultMap>
+
+    <sql id="selectBusBpmnInfoListVo">
+        SELECT id,
+               bpmn_label,
+               bpmn_type,
+               process_definition_key,
+               deploy_time,
+               version,
+               info
+        FROM bus_bpmn_info
+    </sql>
+
+    <!-- 高级搜索和查询列表 -->
+    <select id="selectBusBpmnInfoList" parameterType="BusBpmnInfo" resultMap="BusBpmnInfoResult">
+        <include refid="selectBusBpmnInfoListVo"/>
+        <where>
+            <if test="bpmnType != null">
+                and bpmn_type=#{bpmnType}
+            </if>
+            <if test="params.beginDeployTime != null">
+                and deploy_time &gt;= #{params.beginDeployTime}
+            </if>
+            <if test="params.endDeployTime != null">
+                and deploy_time &lt;= #{params.endDeployTime}
+            </if>
+        </where>
+    </select>
+
+    <!--根据部署deployId查询部署对象-->
+    <select id="selectBusBpmnInfoById" parameterType="Long" resultMap="BusBpmnInfoResult">
+        <include refid="selectBusBpmnInfoListVo"/>
+        where
+        id = #{id}
+    </select>
+
+    <!--根据流程类型查询流程对象-->
+    <select id="selectBusBpmnInfoByBpmnType" resultMap="BusBpmnInfoResult">
+        <include refid="selectBusBpmnInfoListVo"/>
+        <where>
+            <if test="bpmnType != null">
+                and bpmn_type= #{bpmnType}
+            </if>
+        </where>
+    </select>
+
+    <!-- 插入流程部署 -->
+    <insert id="insertBpmnInfo" useGeneratedKeys="true" keyProperty="id">
+        INSERT INTO bus_bpmn_info
+        <trim prefix="(" suffix=")" suffixOverrides=",">
+            <if test="bpmnLabel != null and bpmnLabel != ''">bpmn_label,</if>
+            <if test="bpmnType != null">bpmn_type,</if>
+            <if test="processDefinitionKey != null">process_definition_key,</if>
+            <if test="deployTime != null">deploy_time,</if>
+            <if test="version != null">version,</if>
+            info,
+        </trim>
+        <trim prefix="values (" suffix=")" suffixOverrides=",">
+            <if test="bpmnLabel != null and bpmnLabel != ''">#{bpmnLabel},</if>
+            <if test="bpmnType != null">#{bpmnType},</if>
+            <if test="processDefinitionKey != null">#{processDefinitionKey},</if>
+            <if test="deployTime != null">#{deployTime},</if>
+            <if test="version != null">#{version},</if>
+            #{info},
+        </trim>
+    </insert>
+
+    <delete id="deleteBpmnInfoByType" parameterType="Integer">
+        delete
+        from bus_bpmn_info
+        where bpmn_type = #{bpmnType}
+    </delete>
+
+    <!--根据id删除bus_bpmn_info 记录-->
+    <delete id="deleteBpmnInfoById" parameterType="Long">
+        delete
+        from bus_bpmn_info
+        WHERE id = #{id}
+    </delete>
+</mapper>

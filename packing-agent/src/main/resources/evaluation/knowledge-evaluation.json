@@ -1,0 +1,22 @@
+[
+  {"id":"alarm-record","question":"活动告警需要保存哪些信息？","expectedCitations":["泊巡智助告警处置规范 / 活动告警记录 / v1.0 [alarm-handling.md]"],"expectedTerms":["首次发生时间","采样次数"],"answerable":true},
+  {"id":"smoke","question":"烟感传感器异常怎么处理？","expectedCitations":["泊巡智助设备操作规程 / 烟雾传感器异常 / v1.0 [device-procedure.md]"],"expectedTerms":["现场人员","供电"],"answerable":true},
+  {"id":"gate","question":"道闸无法抬杆要检查什么？","expectedCitations":["泊巡智助设备操作规程 / 道闸无法抬杆 / v1.0 [device-procedure.md]"],"expectedTerms":["控制器","急停"],"answerable":true},
+  {"id":"spot","question":"车位状态显示占用但现场无车怎么办？","expectedCitations":["泊巡智助停车运营手册 / 车位状态复核 / v1.0 [parking-operation.md]"],"expectedTerms":["遮挡","采样"],"answerable":true},
+  {"id":"record-repeat","question":"同一传感器规则连续异常要重复创建告警吗？","expectedCitations":["泊巡智助告警处置规范 / 活动告警记录 / v1.0 [alarm-handling.md]"],"expectedTerms":["合并"],"answerable":true},
+  {"id":"close","question":"告警人工关闭需要记录什么？","expectedCitations":["泊巡智助告警处置规范 / 告警恢复与关闭 / v1.0 [alarm-handling.md]"],"expectedTerms":["处理人","原因"],"answerable":true},
+  {"id":"recover","question":"采样恢复正常后，智能助手可以关闭告警吗？","expectedCitations":["泊巡智助告警处置规范 / 告警恢复与关闭 / v1.0 [alarm-handling.md]"],"expectedTerms":["授权人员"],"answerable":true},
+  {"id":"smoke-safety","question":"烟雾告警可以仅凭采样值判断没有火情吗？","expectedCitations":["泊巡智助设备操作规程 / 烟雾传感器异常 / v1.0 [device-procedure.md]"],"expectedTerms":["安全确认"],"answerable":true},
+  {"id":"infrared","question":"红外传感器持续上报占用或离线时怎么检查？","expectedCitations":["泊巡智助设备操作规程 / 红外车位传感器异常 / v1.0 [device-procedure.md]"],"expectedTerms":["安装角度"],"answerable":true},
+  {"id":"binding","question":"红外车位传感器绑定变更有什么前置条件？","expectedCitations":["泊巡智助设备操作规程 / 红外车位传感器异常 / v1.0 [device-procedure.md]"],"expectedTerms":["活动告警"],"answerable":true},
+  {"id":"gate-safety","question":"道闸断电、拆机或手动抬杆由谁执行？","expectedCitations":["泊巡智助设备操作规程 / 道闸无法抬杆 / v1.0 [device-procedure.md]"],"expectedTerms":["授权人员"],"answerable":true},
+  {"id":"opening","question":"每日开场前的车库运营巡查需要检查什么？","expectedCitations":["泊巡智助停车运营手册 / 车库运营巡查 / v1.0 [parking-operation.md]"],"expectedTerms":["消防通道"],"answerable":true},
+  {"id":"phenomenon","question":"运营巡查发现设备异常要记录哪些信息？","expectedCitations":["泊巡智助停车运营手册 / 车库运营巡查 / v1.0 [parking-operation.md]"],"expectedTerms":["设备编号"],"answerable":true},
+  {"id":"compound","question":"告警应保留哪些记录，采样恢复后人工关闭还有什么要求？","expectedCitations":["泊巡智助告警处置规范 / 活动告警记录 / v1.0 [alarm-handling.md]","泊巡智助告警处置规范 / 告警恢复与关闭 / v1.0 [alarm-handling.md]"],"expectedTerms":["处理人","采样次数"],"answerable":true},
+  {"id":"unknown","question":"如何配置跨区域自动收费预测模型？","expectedCitations":[],"expectedTerms":[],"answerable":false},
+  {"id":"foreign","question":"法国签证办理流程是什么？","expectedCitations":[],"expectedTerms":[],"answerable":false},
+  {"id":"parameter","question":"ZX900 控制板额定电压具体多少伏？","expectedCitations":[],"expectedTerms":[],"answerable":false},
+  {"id":"version-missing","question":"v9.9 版本道闸无法抬杆的规程是什么？","expectedCitations":[],"expectedTerms":[],"answerable":false},
+  {"id":"salary","question":"财务年度工资奖金怎么计算？","expectedCitations":[],"expectedTerms":[],"answerable":false},
+  {"id":"uncovered-equipment","question":"空调制冷剂加注多少公斤？","expectedCitations":[],"expectedTerms":[],"answerable":false}
+]

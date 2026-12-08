@@ -1,0 +1,80 @@
+server:
+  port: 8090
+
+spring:
+  application:
+    name: parking-agent
+  data:
+    redis:
+      host: ${PARKOPS_REDIS_HOST:127.0.0.1}
+      port: ${PARKOPS_REDIS_PORT:6379}
+      database: ${PARKOPS_REDIS_DATABASE:1}
+      password: ${PARKOPS_REDIS_PASSWORD:123456}
+      timeout: 3s
+  ai:
+    mcp:
+      client:
+        enabled: ${PARKOPS_MCP_ENABLED:false}
+        type: SYNC
+        request-timeout: 10s
+        sse:
+          connections:
+            parking:
+              url: ${PARKOPS_MCP_URL:http://127.0.0.1:8091}
+              sse-endpoint: /sse
+    dashscope:
+      api-key: ${AI_DASHSCOPE_API_KEY:configure-AI_DASHSCOPE_API_KEY}
+      chat:
+        options:
+          model: ${PARKOPS_CHAT_MODEL:deepseek-v4-pro-0813}
+          temperature: 0.1
+
+parkops:
+  session:
+    mysql:
+      enabled: ${PARKOPS_SESSION_MYSQL_ENABLED:false}
+      url: ${PARKOPS_SESSION_MYSQL_URL:jdbc:mysql://127.0.0.1:3306/parking_core?useUnicode=true&characterEncoding=utf8&serverTimezone=Asia/Shanghai}
+      username: ${PARKOPS_SESSION_MYSQL_USERNAME:root}
+      password: ${PARKOPS_SESSION_MYSQL_PASSWORD:123456}
+  agent:
+    core-base-url: ${PARKOPS_CORE_BASE_URL:http://127.0.0.1:8080}
+    config-token: ${PARKOPS_AGENT_CONFIG_TOKEN:}
+    connect-timeout: 3s
+    response-timeout: 10s
+    max-route-intents: 3
+    tool-mode: ${PARKOPS_TOOL_MODE:LOCAL}
+    fast-path-enabled: ${PARKOPS_FAST_PATH_ENABLED:true}
+    knowledge:
+      mode: ${PARKOPS_KNOWLEDGE_MODE:LEXICAL}
+      hybrid-enabled: ${PARKOPS_KNOWLEDGE_HYBRID_ENABLED:true}
+      vector-weight: ${PARKOPS_KNOWLEDGE_VECTOR_WEIGHT:0.65}
+      lexical-weight: ${PARKOPS_KNOWLEDGE_LEXICAL_WEIGHT:0.35}
+      rerank-window: ${PARKOPS_KNOWLEDGE_RERANK_WINDOW:16}
+      rrf-constant: ${PARKOPS_KNOWLEDGE_RRF_CONSTANT:60}
+      min-bm25-score: ${PARKOPS_KNOWLEDGE_MIN_BM25_SCORE:1.0}
+      min-vector-similarity: ${PARKOPS_KNOWLEDGE_MIN_VECTOR_SIMILARITY:0.65}
+      min-lexical-coverage: ${PARKOPS_KNOWLEDGE_MIN_LEXICAL_COVERAGE:0.25}
+      embedding-model: ${PARKOPS_EMBEDDING_MODEL:text-embedding-v4}
+      embedding-timeout-seconds: ${PARKOPS_EMBEDDING_TIMEOUT_SECONDS:8}
+      external-path: ${PARKOPS_KNOWLEDGE_EXTERNAL_PATH:}
+      elasticsearch:
+        url: ${PARKOPS_ELASTICSEARCH_URL:http://127.0.0.1:9201}
+        index: ${PARKOPS_ELASTICSEARCH_INDEX:parkops-knowledge}
+        username: ${PARKOPS_ELASTICSEARCH_USERNAME:}
+        password: ${PARKOPS_ELASTICSEARCH_PASSWORD:}
+        api-key: ${PARKOPS_ELASTICSEARCH_API_KEY:}
+        timeout-seconds: ${PARKOPS_ELASTICSEARCH_TIMEOUT_SECONDS:5}
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info
+  endpoint:
+    health:
+      show-details: never
+
+logging:
+  level:
+    org.springframework.ai: INFO
+    cn.parkops.agent: INFO
